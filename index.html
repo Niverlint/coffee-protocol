@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Протокол приготовления к.о.ф.е</title>
+  <meta name="description" content="Подробное руководство по приготовлению одной чашки к.о.ф.е в семи этапах.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">Завариваем протокол…</div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="#hero"><span class="nav-logo-mark" aria-hidden="true"></span>Главная</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Меню</button>
+    <nav class="nav-links" id="navLinks" aria-label="Разделы">
+      <a href="#about">Протокол</a>
+
+      <div class="nav-dropdown">
+        <a href="#stages">Этапы</a>
+        <ul class="nav-submenu">
+          <li><a href="#stage-1">1. Сбор зёрен</a></li>
+          <li><a href="#stage-2">2. Обработка</a></li>
+          <li><a href="#stage-3">3. Обжарка</a></li>
+          <li><a href="#stage-4">4. Помол</a></li>
+          <li><a href="#stage-5">5. Настаивание</a></li>
+          <li><a href="#stage-6">6. Зачарование</a></li>
+          <li><a href="#stage-7">7. Подача и результат</a></li>
+        </ul>
+      </div>
+
+      <a href="#project">О проекте</a>
+      <a href="page1.html">Пояснения</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <canvas id="coffee" aria-label="Чашка к.о.ф.е, вид сверху"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Протокол МКСК-ПР-0093 · редакция 1.0</p>
+      <h1 class="hero-title">
+        <span class="hero-title-line"><span>ПРОТОКОЛ</span></span>
+        <span class="hero-title-line"><span class="accent-text">к.о.ф.е.</span></span>
+      </h1>
+      <p class="hero-sub">Подробное руководство по приготовлению одной чашки к.о.ф.е в семи этапах.</p>
+    </div>
+  </section>
+
+  <main>
+    <!-- Страница 1: назначение протокола -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-eyebrow reveal">Введение</p>
+        <h2 class="section-title reveal">Назначение<br><em>протокола</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>Текущий этап</dt><dd>введение</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>абсолютная</dd></div>
+        </dl>
+        <div class="two-col">
+          <p class="lead reveal">Этот сайт создан, чтобы подробно показать, как приготовить одну чашку к.о.ф.е: от получения зёрен до готового напитка. Специальной подготовки не требуется.</p>
+          <div class="text reveal">
+            <h3>Что понадобится</h3>
+            <ul>
+              <li>к.о.ф.ейные зёрна (около 70 штук)</li>
+              <li>питьевая вода (200 мл)</li>
+              <li>чашка</li>
+              <li>спальное место<sup></li>
+            </ul>
+            <p>Читайте разделы по порядку и не переходите к следующему этапу, пока не закончен предыдущий. Удивляться описанным действиям не рекомендуется: все они необходимы.</p>
+            <p>1. Готовый к.о.ф.е также продаётся в магазинах. Протокол предназначен для тех, кого этот вариант не устраивает.<br>2. Нужно для некоторых методов получения сырья. Если ваш метод не требует сна, можно не использовать.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обзор этапов -->
+    <section class="section" id="stages">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этапы</p>
+        <h2 class="section-title reveal">Семь шагов<br><em>к одной чашке</em></h2>
+        <div class="cards">
+          <a class="card reveal" href="#stage-1"><div class="card-num">I</div><h3>Сбор зёрен</h3><p>Получение сырья, от качества которого зависит весь напиток.</p></a>
+          <a class="card reveal" href="#stage-2" style="--d:.05s"><div class="card-num">II</div><h3>Обработка</h3><p>Очистка и подготовка зёрен.</p></a>
+          <a class="card reveal" href="#stage-3" style="--d:.1s"><div class="card-num">III</div><h3>Обжарка</h3><p>Определяет вкус и аромат.</p></a>
+          <a class="card reveal" href="#stage-4" style="--d:.15s"><div class="card-num">IV</div><h3>Помол</h3><p>Измельчение обжаренных зёрен.</p></a>
+          <a class="card reveal" href="#stage-5" style="--d:.2s"><div class="card-num">V</div><h3>Настаивание</h3><p>Выдержка молотого к.о.ф.е для раскрытия вкуса.</p></a>
+          <a class="card reveal" href="#stage-6" style="--d:.25s"><div class="card-num">VI</div><h3>Зачарование</h3><p>Дополнительная обработка для улучшения свойств напитка.</p></a>
+          <a class="card reveal" href="#stage-7" style="--d:.3s"><div class="card-num">VII</div><h3>Подача и результат</h3><p>Получение готового напитка.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этап 1 (страница 2) -->
+    <section class="section stage" id="stage-1" data-stage="1">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этап 1 из 7</p>
+        <h2 class="section-title reveal">Сбор зёрен<br><em>Бесконечные джунгли</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>Зёрен в наличии</dt><dd>0 из 70</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>абсолютная</dd></div>
+        </dl>
+        <p class="reminder reveal">Вы пришли сюда за к.о.ф.ейными зёрнами. На текущий момент у вас нет ни одного зерна.</p>
+        <div class="two-col">
+          <div class="text reveal">
+            <h3>Выбор места</h3>
+            <p>Зёрна с обычных плантаций для нашего протокола не подходят: они слишком обычные. Рекомендуется получать сырьё в Бесконечных джунглях.</p>
+            <p>Бесконечные джунгли не отмечены на картах, так как у них нет края. Попасть туда можно только во сне.</p>
+            <p class="warning"><strong>Внимание.</strong> Исполнителю не рекомендуется отказываться от задания Царя обезьян. Это замедляет процесс, а Царь обезьян не любит, когда процесс замедляется.</p>
+          </div>
+          <div class="reveal">
+            <h3 class="section-eyebrow">Как попасть в джунгли</h3>
+            <ol class="steps">
+              <li>Подготовьте спальное место.</li>
+              <li>Возьмите экземпляр китайского романа «Путешествие на Запад».</li>
+              <li>Читайте роман, пока не уснёте.</li>
+              <li>Оказавшись в джунглях, найдите Царя обезьян Сунь Укуна.</li>
+              <li>Выслушайте задание Царя обезьян и выполните его.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этап 2 (страница 3) -->
+    <section class="section stage" id="stage-2" data-stage="2">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этап 2 из 7</p>
+        <h2 class="section-title reveal">Обработка<br><em>Очистка и подготовка зёрен</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>Зёрен в наличии</dt><dd>70 из 70</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>абсолютная</dd></div>
+        </dl>
+        <p class="reminder reveal">Вы пришли за к.о.ф.е. Теперь у вас есть 70 зёрен, но пока это не к.о.ф.е. Как именно вы их получили, в протоколе не рассматривается.</p>
+        <div class="two-col">
+          <div class="text reveal">
+            <h3>Зачем нужна обработка</h3>
+            <p>Зёрна, добытые во сне, содержат остаточный сон. Если его не удалить, готовый напиток будет вызывать зевоту.</p>
+            <h3>Оборудование</h3>
+            <p>Потребуются рудомойка и термальная центрифуга. Оба аппарата работают на энергии EU. Подключите их к генератору. Бытовая розетка не подходит: у неё недостаточно амбиций.</p>
+            <p class="warning"><strong>Внимание.</strong> Не открывайте термальную центрифугу во время работы. Зёрна, вылетевшие за её пределы, считаются потерянными. Потерянные зёрна не возвращаются.</p>
+          </div>
+          <div class="reveal">
+            <h3 class="section-eyebrow">Порядок работы</h3>
+            <ol class="steps">
+              <li>Пересчитайте зёрна. Должно быть ровно 70. Если зёрен оказалось 71, лишнее верните в джунгли.</li>
+              <li>Загрузите зёрна в рудомойку и промывайте проточной водой, пока вода не перестанет зевать.</li>
+              <li>Переложите зёрна в термальную центрифугу и высушите. Крышка должна быть закрыта.</li>
+              <li>Достаньте зёрна и осмотрите каждое. Уберите всё, что зерном не является: камни, пуговицы, мелких богов.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этап 3 (страница 4) -->
+    <section class="section stage" id="stage-3" data-stage="3">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этап 3 из 7</p>
+        <h2 class="section-title reveal">Обжарка<br><em>Нижний мир</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>Зёрен в наличии</dt><dd>70 из 70</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>абсолютная (подтверждена повторно)</dd></div>
+        </dl>
+        <p class="reminder reveal">Вы пришли за к.о.ф.е. Зёрен по-прежнему 70. Теперь их нужно обжарить, а для этого придётся покинуть привычное измерение.</p>
+        <div class="two-col">
+          <div class="text reveal">
+            <h3>Почему не подходит обычная печь</h3>
+            <p>Домашняя духовка не даёт нужного вкуса: ей не хватает драматичности. Профессиональная обжарка проводится в Нижнем мире.</p>
+            <p class="warning"><strong>Внимание.</strong> Если после второго треска слышен плач гаста, прекратите обжарку немедленно. Гаст качество зёрен не оценит.</p>
+          </div>
+          <div class="reveal">
+            <h3 class="section-eyebrow">Порядок работы</h3>
+            <ol class="steps"><li>Постройте портал: рамка из обсидиана размером 4 × 5 блоков. Зажгите её изнутри кремнём и огнивом.</li>
+<li>Наденьте огнеупорную одежду. С собой берите только зёрна, железную сковороду и ложку для помешивания.</li>
+<li>Войдите в портал. Цвет неба и местные жители в Нижнем мире считаются нормой.</li>
+<li>Найдите берег лавового озера. Поставьте сковороду там, где термометр показывает 220 °C.</li>
+<li>Обжаривайте 12 минут, помешивая каждые 2 минуты. Первый треск зёрен означает, что обжарка идёт правильно. Второй означает, что пора заканчивать.</li>
+<li>Снимите сковороду, остудите зёрна и вернитесь через портал.</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этап 4 (страница 5) -->
+    <section class="section stage" id="stage-4" data-stage="4">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этап 4 из 7</p>
+        <h2 class="section-title reveal">Помол<br><em>Измельчение обжаренных зёрен</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>Зёрен в наличии</dt><dd>70 из 70 (обжаренные)</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>абсолютная</dd></div>
+        </dl>
+        <p class="reminder reveal">Вы пришли за к.о.ф.е. Зёрна обжарены, но остаются целыми. Пить их в таком виде не рекомендуется.</p>
+        <div class="two-col">
+          <div class="text reveal">
+            <h3>Попытка первая: промышленный измельчитель</h3>
+            <p>Для помола используется измельчитель из промышленного комплекса с тремя улучшениями скорости. Он потребляет столько EU, сколько небольшой город потребляет за сутки, и всё равно считается лучшим на рынке.</p>
+            <p>Результат: часть зёрен превратилась в пыль, а часть осталась камнями. Неравномерный помол недопустим по пункту 4.2 протокола. Придётся искать другое решение.</p>
+            <h3>Попытка вторая: мельница Сампо</h3>
+            <p>Сампо — волшебная мельница из карело-финского эпоса. Она измельчает всё, что нужно владельцу. Для к.о.ф.е используется обратный режим: мельница измельчает только то, что владельцу не нужно.</p>
+            <p class="warning"><strong>Внимание.</strong> Заявление должно быть искренним. Мельница определяет ложь по вкусу. Исполнителю рекомендуется заранее убедить себя.</p>
+          </div>
+          <div class="reveal">
+            <h3 class="section-eyebrow">Как запустить Сампо</h3>
+            <ol class="steps"><li>Отправьтесь в Похъёлу, где хранится Сампо. Вход с севера, при этом неважно, с какой стороны света вы находитесь.</li>
+<li>Напишите заявление: «к.о.ф.е мне не нужен».</li>
+<li>Подпишите заявление при свидетеле.<sup></li>
+<li>Положите зёрна на жернова и поверните ручку три раза по солнцу.</li>
+<li>Соберите готовый помол. Заявление при этом не возвращается.</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этап 5 (страница 6) -->
+    <section class="section stage" id="stage-5" data-stage="5">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этап 5 из 7</p>
+        <h2 class="section-title reveal">Настаивание<br><em>Выдержка молотого к.о.ф.е</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>к.о.ф.е в наличии</dt><dd>18 г молотого</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>формально отсутствует</dd></div>
+        </dl>
+        <p class="reminder reveal">Вы пришли за к.о.ф.е. Вы по-прежнему не помните, зачем. Это нормально.</p>
+        <div class="two-col">
+          <div class="text reveal">
+            <h3>Проблема</h3>
+            <p>По стандарту молотый к.о.ф.е заваривают 4 минуты. Но настоящий вкус появляется только после нескольких тысяч лет выдержки. Эти требования противоречат друг другу. Протокол признаёт такое противоречие допустимым.</p>
+            <h3>Решение: релятивистское настаивание</h3>
+            <p>Вблизи очень массивного объекта время течёт медленнее. Поэтому для настаивания используется чёрная дыра.</p>
+            <p class="warning"><strong>Внимание.</strong> Не опускайте пресс глубже горизонта событий. Всё, что пересекло горизонт событий, считается списанным.</p>
+          </div>
+          <div class="reveal">
+            <h3 class="section-eyebrow">Порядок работы</h3>
+            <ol class="steps"><li>Засыпьте 18 г молотого к.о.ф.е во френч-пресс и залейте водой 93 °C.</li>
+<li>Привяжите френч-пресс к тросу. Трос должен быть длиннее, чем вы ожидаете.</li>
+<li>Отправляйтесь к ближайшей известной чёрной дыре. Она находится примерно в полутора тысячах световых лет. Способ добраться опущен как очевидный.</li>
+<li>Опустите пресс к горизонту событий так, чтобы по вашим часам прошло 4 минуты. Для к.о.ф.е за это время пройдёт около 40 000 лет.</li>
+<li>Поднимите пресс. Плунжер пока не нажимайте.</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Этап 6 (страница 7) -->
+    <section class="section stage" id="stage-6" data-stage="6">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этап 6 из 7</p>
+        <h2 class="section-title reveal">Зачарование<br><em>Дополнительная обработка</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>к.о.ф.е в наличии</dt><dd>18 г молотого</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>формально отсутствует</dd></div>
+        </dl>
+        <p class="reminder reveal">Вы пришли за к.о.ф.е. Молотый к.о.ф.е у вас есть, а желания пить его нет. Для обоих вопросов нужен один и тот же специалист.</p>
+        <div class="two-col">
+          <div class="text reveal">
+            <h3>Зачем нужно зачарование</h3>
+            <p>Обычный к.о.ф.е, прошедший чёрную дыру, нуждается в дополнительной экстракции. Её проводят только на столе зачарований, а стол зачарований находится в мире магии.</p>
+            <p class="warning"><strong>Внимание.</strong> Не принимайте предложение остаться. Все предложения волшебника выгодны. Именно поэтому их не принимают.</p>
+          </div>
+          <div class="reveal">
+            <h3 class="section-eyebrow">Порядок работы</h3>
+            <ol class="steps"><li>Выйдите на улицу и повернитесь против часовой стрелки три раза. Дверь в мир магии появится сама.</li>
+<li>Найдите величайшего волшебника. Он живёт в башне, которая выглядит как башня. Приём без записи по вторникам.</li>
+<li>Принесите плату. Волшебник принимает одну валюту: один вторник.</li>
+<li>Положите к.о.ф.е на стол зачарований. Вокруг должно быть 15 книжных полок, а в слоте лежать лазурит.</li>
+<li>Выберите чары «Починка». Она восстанавливает всё, что износилось, включая желание пить к.о.ф.е.</li>
+<li>Вернитесь в мир технологий тем же путём.</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Подача и результат (страница 8) -->
+    <section class="section stage" id="stage-7" data-stage="7">
+      <div class="container">
+        <p class="section-eyebrow reveal">Этап 7 из 7</p>
+        <h2 class="section-title reveal">Подача и результат<br><em>Одна чашка к.о.ф.е</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>к.о.ф.е в наличии</dt><dd>1 чашка (200 мл)</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>отсутствует</dd></div>
+        </dl>
+        <p class="reminder reveal">Вы пришли за к.о.ф.е. Вот он.</p>
+        <div class="stats reveal">
+          <div class="stat"><div class="stat-value"><span class="counter" data-target="6" data-format="plain">0</span> из 10</div><div class="stat-label">оценка дегустации. Вкус: к.о.ф.е</div></div>
+          <div class="stat"><div class="stat-value"><span class="counter" data-target="65" data-format="plain">0</span> °C</div><div class="stat-label">температура напитка: остыл в дороге</div></div>
+          <div class="stat"><div class="stat-value"><span class="counter" data-target="200" data-format="plain">0</span> мл</div><div class="stat-label">объём одной чашки</div></div>
+          <div class="stat"><div class="stat-value"><span class="counter" data-target="40000" data-format="space">0</span> лет</div><div class="stat-label">настаивание к.о.ф.е у горизонта событий</div></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h3 class="section-eyebrow">Подача</h3>
+            <ol class="steps"><li>Плавно нажмите плунжер френч-пресса.</li>
+<li>Налейте к.о.ф.е в чашку. По желанию добавьте молоко или сахар.</li>
+<li>Пейте в течение 20 минут.</li></ol>
+          </div>
+          <div class="text reveal">
+            <h3>Реестр затрат</h3>
+            <ul><li>энергия EU: суточное потребление небольшого города</li>
+<li>время настаивания: около 40 000 лет</li>
+<li>вторников: 1</li>
+<li>заявлений об отказе от к.о.ф.е: 1</li></ul>
+            <h3>Реестр последствий</h3>
+            <ul><li>один бог получил выговор</li>
+<li>в вашем календаре отсутствует один вторник</li>
+<li>одно зерно осталось в джунглях (допустимо)</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Информация о проекте (страница 9) -->
+    <section class="section" id="project">
+      <div class="container">
+        <p class="section-eyebrow reveal">Справочная страница</p>
+        <h2 class="section-title reveal">О проекте<br><em>Информация о сайте</em></h2>
+        <dl class="status reveal">
+          <div><dt>Цель</dt><dd>приготовить к.о.ф.е</dd></div>
+          <div><dt>Статус протокола</dt><dd>завершён</dd></div>
+          <div><dt>Необходимость продолжения</dt><dd>отсутствует</dd></div>
+        </dl>
+        <div class="two-col">
+          <div class="text reveal">
+            <h3>О сайте</h3>
+            <p>Протокол МКСК-ПР-0093 составлен Международным комитетом по стандартизации к.о.ф.е. Комитет состоит из одного человека. Сайт создан как учебный проект на HTML, CSS и JavaScript.</p>
+            <h3>Автор</h3>
+            <p>[имя автора]. Комитет настаивает на том, что автор ни разу не удивился.</p>
+            <h3>Технологии</h3>
+            <ul>
+              <li>HTML, CSS и JavaScript без библиотек</li>
+              <li>Чашка к.о.ф.е на главной нарисована на canvas</li>
+              <li>Форма обратной связи проверяется регулярными выражениями (validation.js)</li>
+              <li>Страница «Пояснения»: карточки и подробности из JSON, комментарии с добавлением, изменением, удалением и сохранением в localStorage</li>
+              <li>Конвертер валют на странице «Пояснения»: курсы читаются из JSON и пересчитываются при вводе</li>
+              <li>Шрифты Unbounded и Inter из Google Fonts</li>
+            </ul>
+            <h3>Вдохновение и благодарности</h3>
+            <ul>
+              <li>Дизайн основан на шаблоне «Black» (github.com/thecolorisblack/Black): чёрная дыра заменена на чашку к.о.ф.е.</li>
+              <li>Идея подачи: юмористическое видео о приготовлении к.о.ф.е, где невозможное описывается как обычная техника.</li>
+              <li>Отсылки: «Путешествие на Запад», карело-финский эпос и мельница Сампо, IndustrialCraft 2, Minecraft.</li>
+            </ul>
+            <p class="warning"><strong>Отказ от ответственности.</strong> Авторы не несут ответственности за потерянные зёрна, вторники и измерения. Повторять описанное не рекомендуется. Готовый к.о.ф.е по-прежнему продаётся в магазинах.</p>
+          </div>
+          <div class="reveal">
+            <h3 class="section-eyebrow">Обратная связь</h3>
+            <p class="closing" style="margin:0 0 24px">Если у вас остались вопросы по протоколу, оставьте заявку. Комитет рассмотрит её в порядке очереди.</p>
+            <form id="contact-form" class="form" novalidate>
+              <div class="field"><label for="fio">ФИО</label>
+                <input type="text" id="fio" name="fio" autocomplete="name" placeholder="Иванов Иван Иванович" aria-describedby="fio-error" aria-invalid="false" required>
+                <p class="error" id="fio-error" aria-live="polite"></p></div>
+              <div class="field"><label for="phone">Номер телефона</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+996 555 123 456" aria-describedby="phone-error" aria-invalid="false" required>
+                <p class="error" id="phone-error" aria-live="polite"></p></div>
+              <div class="field"><label for="email">Почта</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-error" aria-invalid="false" required>
+                <p class="error" id="email-error" aria-live="polite"></p></div>
+              <button type="submit" class="btn">Отправить заявку</button>
+              <p class="success" id="form-success" role="status" hidden>Заявка принята. Комитет ответит в течение 40 000 лет.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="outro">
+      <div class="container">
+        <p class="outro-text reveal">Следующий протокол: мытьё чашки.<br>Предварительная сложность: высокая.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">МКСК-ПР-0093</span>
+      <span><a href="page1.html">Пояснения</a> · © 2026 МКСК. Все права на к.о.ф.е защищены.</span>
+    </div>
+  </footer>
+
+  <script src="js/coffee.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пояснения</title>
+  <meta name="description" content="Краткие пояснения ко всем процессам и отсылкам протокола и комментарии посетителей.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/page10.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="loader" id="loader"><div class="loader-ring"></div><div class="loader-text">Завариваем протокол…</div></div>
+  <header class="nav scrolled" id="nav">
+    <a class="nav-logo" href="index.html"><span class="nav-logo-mark" aria-hidden="true"></span>Главная</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Меню</button>
+    <nav class="nav-links" id="navLinks" aria-label="Разделы">
+      <a href="index.html#about">Протокол</a>
+      <a href="index.html#stages">Этапы</a>
+      <a href="index.html#project">О проекте</a>
+      <a href="page1.html" aria-current="page">Пояснения</a>
+    </nav>
+  </header>
+  <section class="page-hero">
+    <p class="hero-eyebrow">Приложение к протоколу</p>
+    <h1>Пояснения<br><span class="accent-text">что есть что</span></h1>
+  </section>
+  <main class="container">
+
+			<p class="intro center">Ниже кратко описаны все процессы, материалы и отсылки, упомянутые на сайте. Нажмите на карточку, чтобы узнать подробности.</p>
+
+			<section id="list-section">
+				<div id="product-grid" class="grid"></div>
+			</section>
+
+			<section id="detail-section" class="modal hidden" role="dialog" aria-modal="true" aria-label="Подробная информация">
+				<div class="modal-content">
+					<button id="close-btn" class="close" type="button" aria-label="Закрыть">&times;</button>
+					<div id="detail-card"></div>
+				</div>
+			</section>
+
+			<section id="converter">
+				<div class="paper">
+					<div class="paperborder">
+						<h3 class="center">Конвертер валют</h3>
+						<p class="converter-lead">Введите сумму в любом поле, остальные пересчитаются сами.</p>
+						<div class="converter-grid">
+							<div class="field">
+								<label for="cur-caps">Бутылочные крышки</label>
+								<input type="number" id="cur-caps" data-currency="caps" min="0" step="any" placeholder="0">
+							</div>
+							<div class="field">
+								<label for="cur-ncr">Доллары НКР</label>
+								<input type="number" id="cur-ncr" data-currency="ncr" min="0" step="any" placeholder="0">
+							</div>
+							<div class="field">
+								<label for="cur-legion">Монеты Легиона Цезаря</label>
+								<input type="number" id="cur-legion" data-currency="legion" min="0" step="any" placeholder="0">
+							</div>
+							<div class="field">
+								<label for="cur-gold">Золотые слитки</label>
+								<input type="number" id="cur-gold" data-currency="gold" min="0" step="any" placeholder="0">
+							</div>
+							<div class="field">
+								<label for="cur-prewar">Довоенные деньги</label>
+								<input type="number" id="cur-prewar" data-currency="prewar" min="0" step="any" placeholder="0">
+							</div>
+						</div>
+						<p class="converter-error" id="converterError" role="status" aria-live="polite"></p>
+					</div>
+				</div>
+			</section>
+
+			<section id="comments">
+
+				<div class="paper">
+					<div class="paperborder">
+
+						<h3 class="center">Комментарии</h3>
+
+						<p class="comments-lead">Оставьте комментарий к протоколу. Все комментарии публикуются анонимно: вам автоматически присваивается номер (Аноним 5, Аноним 6 и так далее). Ваши комментарии сохраняются в этом браузере.</p>
+
+						<form id="commentForm" class="comment-form" novalidate>
+
+							<input type="hidden" id="commentId">
+
+							<div class="field">
+								<label for="commentText">Комментарий</label>
+								<textarea id="commentText" name="text" rows="4" maxlength="300" placeholder="Как прошло приготовление?" aria-describedby="commentError" required></textarea>
+							</div>
+
+							<p class="comment-error" id="commentError" aria-live="polite"></p>
+
+							<div class="form-buttons">
+								<button type="submit" class="btn" id="commentSubmit">Добавить комментарий</button>
+								<button type="button" class="btn btn-light" id="commentCancel" hidden>Отмена</button>
+							</div>
+
+							<p class="comment-status" id="commentStatus" role="status"></p>
+
+						</form>
+
+						<div class="comments-bar">
+							<span id="commentsCount" class="comments-count"></span>
+							<div class="bar-buttons">
+								<button type="button" class="btn btn-light btn-small" id="resetStorageBtn">Вернуть по умолчанию</button>
+							</div>
+						</div>
+
+						<div id="commentsContainer" class="comments-list"></div>
+
+					</div>
+				</div>
+
+			</section>
+
+		</main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">МКСК-ПР-0093</span>
+      <span><a href="index.html">На главную</a> · © 2026 МКСК. Все права на кофе защищены.</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/page10.js"></script>
+</body>
+</html>
